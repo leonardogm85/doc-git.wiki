@@ -1,16 +1,16 @@
 **Staging area -> Local repository**
 
-**Commit the staged changes by text editor**
+**Commit the staged changes (Use text editor)**
 ~~~
 git commit
 ~~~
 
-**Commit the staged changes by command line**
+**Commit the staged changes (Use command line)**
 ~~~
 git commit -m "feat: create new feature"
 ~~~
 
-**Stage all changes (Except untracked files) and commit by command line**
+**Stage all changes (Except untracked files) and commit**
 ~~~
 git commit -a -m "docs: create new document"
 ~~~
@@ -25,12 +25,12 @@ git commit --amend -m "fix: prevent racing of requests"
 git commit --amend --no-edit
 ~~~
 
-**Commit the staged changes by command line (Only specific directory)**
+**Commit the staged changes (Only specific directory)**
 ~~~
 git commit directory-name -m "feat: add directory"
 ~~~
 
-**Commit the staged changes by command line (Only specific file)**
+**Commit the staged changes (Only specific file)**
 ~~~
 git commit file-name -m "feat: add file"
 ~~~
