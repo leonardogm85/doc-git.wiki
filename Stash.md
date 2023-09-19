@@ -28,7 +28,7 @@ git stash list
 git stash pop stash-index
 ~~~
 
-** Stash the changes in a dirty working directory away (Drop) (Default stash index is 0)**
+**Stash the changes in a dirty working directory away (Drop) (Default stash index is 0)**
 ~~~
 git stash drop stash-index
 ~~~
